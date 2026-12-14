@@ -1,0 +1,6 @@
+{
+  "jira": "TP-6713",
+  "scenario": "SOC-1",
+  "expect_change_control": "N/A / not measured",
+  "fail_if": "score 100 or PASS"
+}
